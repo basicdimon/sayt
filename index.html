@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crimea Polive - Автоматический полив газонов</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                     <img src="logo.svg" alt="Crimea Polive" class="logo-img">
+                 </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Автоматический полив <span class="highlight">нового поколения</span></h1>
+            <p class="hero-subtitle">Современные системы полива для идеального газона круглый год</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Заказать консультацию</button>
+                <button class="btn btn-secondary">Посмотреть работы</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Изображение теперь используется как фон секции -->
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <p class="section-subtitle">Полный спектр услуг для вашего идеального газона</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shower"></i>
+                    </div>
+                    <h3>Автоматический полив</h3>
+                    <p>Современные системы автополива с программируемыми контроллерами и датчиками влажности</p>
+                    <ul class="service-features">
+                        <li>Программируемые таймеры</li>
+                        <li>Датчики дождя и влажности</li>
+                        <li>Зональное управление</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Монтаж систем</h3>
+                    <p>Профессиональная установка систем полива с гарантией качества и долговечности</p>
+                    <ul class="service-features">
+                        <li>Проектирование системы</li>
+                        <li>Прокладка трубопроводов</li>
+                        <li>Настройка оборудования</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Озеленение</h3>
+                    <p>Комплексное озеленение территории с подбором растений и ландшафтным дизайном</p>
+                    <ul class="service-features">
+                        <li>Ландшафтный дизайн</li>
+                        <li>Подбор растений</li>
+                        <li>Создание газонов</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Консервация на зиму</h3>
+                    <p>Подготовка системы полива к зимнему периоду для защиты от замерзания</p>
+                    <ul class="service-features">
+                        <li>Слив воды из системы</li>
+                        <li>Продувка трубопроводов</li>
+                        <li>Защита оборудования</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Посадка растений</h3>
+                    <p>Профессиональная посадка деревьев, кустарников и цветов с последующим уходом</p>
+                    <ul class="service-features">
+                        <li>Подготовка почвы</li>
+                        <li>Посадка растений</li>
+                        <li>Уход и подкормка</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Обслуживание</h3>
+                    <p>Регулярное техническое обслуживание и ремонт систем автоматического полива</p>
+                    <ul class="service-features">
+                        <li>Диагностика системы</li>
+                        <li>Замена компонентов</li>
+                        <li>Настройка программ</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Наши работы</h2>
+            <p class="section-subtitle">Примеры реализованных проектов</p>
+            
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Все работы</button>
+                <button class="filter-btn" data-filter="irrigation">Автополив</button>
+                <button class="filter-btn" data-filter="landscaping">Озеленение</button>
+                <button class="filter-btn" data-filter="planting">Посадка</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="irrigation">
+                    <div class="gallery-image">
+                        <div class="placeholder-image irrigation-bg">
+                            <i class="fas fa-shower"></i>
+                            <span>Система автополива</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Загородный дом в Подмосковье</h4>
+                        <p>Установка системы автополива на участке 15 соток</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="landscaping">
+                    <div class="gallery-image">
+                        <div class="placeholder-image landscaping-bg">
+                            <i class="fas fa-tree"></i>
+                            <span>Ландшафтный дизайн</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Коттеджный поселок</h4>
+                        <p>Комплексное озеленение с системой полива</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="planting">
+                    <div class="gallery-image">
+                        <div class="placeholder-image planting-bg">
+                            <i class="fas fa-seedling"></i>
+                            <span>Посадка растений</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Городской парк</h4>
+                        <p>Посадка декоративных растений и газона</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="irrigation">
+                    <div class="gallery-image">
+                        <div class="placeholder-image irrigation-bg">
+                            <i class="fas fa-tint"></i>
+                            <span>Капельный полив</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Теплица и огород</h4>
+                        <p>Система капельного полива для овощных культур</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="landscaping">
+                    <div class="gallery-image">
+                        <div class="placeholder-image landscaping-bg">
+                            <i class="fas fa-leaf"></i>
+                            <span>Газон премиум</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Элитный газон</h4>
+                        <p>Создание идеального газона с автополивом</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="planting">
+                    <div class="gallery-image">
+                        <div class="placeholder-image planting-bg">
+                            <i class="fas fa-flower-tulip"></i>
+                            <span>Цветники</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Цветочные композиции</h4>
+                        <p>Создание ярких цветников с системой полива</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Почему выбирают нас?</h2>
+                    <p>Мы - команда молодых профессионалов, которые используют самые современные технологии для создания идеальных систем полива.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>20+ лет опыта</h4>
+                                <p>Более 500 успешно реализованных проектов</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Гарантия качества</h4>
+                                <p>3 года гарантии на все виды работ</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Быстрая установка</h4>
+                                <p>Монтаж системы за 1-3 дня</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-graphic">
+                        <i class="fas fa-users"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <p class="section-subtitle">Получите бесплатную консультацию уже сегодня</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 978 733 95 41</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>mail@crimeapoliv.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г.Симферополь</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн-Пт: 9:00-18:00<br>Сб-Вс: 10:00-16:00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Выберите услугу</option>
+                            <option value="irrigation">Автоматический полив</option>
+                            <option value="installation">Монтаж системы</option>
+                            <option value="landscaping">Озеленение</option>
+                            <option value="winterization">Консервация на зиму</option>
+                            <option value="planting">Посадка растений</option>
+                            <option value="maintenance">Обслуживание</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Опишите ваш проект" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                         <img src="logo.svg" alt="Crimea Polive" class="logo-img">
+                     </div>
+                    <p>Современные решения для автоматического полива и озеленения</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/crimeapoliv/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://vk.com/club111947271" target="_blank"><i class="fab fa-vk"></i></a>
+                        <a href="https://t.me/CrimeaPoliv" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#">Автоматический полив</a></li>
+                        <li><a href="#">Монтаж систем</a></li>
+                        <li><a href="#">Озеленение</a></li>
+                        <li><a href="#">Консервация на зиму</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 978 733 95 41</li>
+                        <li><i class="fas fa-envelope"></i> mail@crimeapoliv.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> г.Симферополь</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crimea Polive. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

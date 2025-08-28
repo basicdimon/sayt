@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" width="500" height="350">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grassGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#7CB342;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sunGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD54F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFC107;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Небо -->
+  <rect x="0" y="0" width="500" height="220" fill="url(#skyGradient)"/>
+  
+  <!-- Газон -->
+  <ellipse cx="250" cy="280" rx="250" ry="70" fill="url(#grassGradient)"/>
+  
+  <!-- Детали травы -->
+  <g opacity="0.6">
+    <path d="M50 300 Q55 290 60 300" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M80 305 Q85 295 90 305" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M120 302 Q125 292 130 302" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M160 308 Q165 298 170 308" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M200 304 Q205 294 210 304" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M240 306 Q245 296 250 306" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M280 303 Q285 293 290 303" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M320 307 Q325 297 330 307" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M360 305 Q365 295 370 305" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M400 302 Q405 292 410 302" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M440 308 Q445 298 450 308" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Солнце -->
+  <circle cx="420" cy="60" r="30" fill="url(#sunGradient)"/>
+  <g stroke="#FFD54F" stroke-width="3" opacity="0.8">
+    <line x1="420" y1="20" x2="420" y2="30"/>
+    <line x1="420" y1="90" x2="420" y2="100"/>
+    <line x1="380" y1="60" x2="390" y2="60"/>
+    <line x1="450" y1="60" x2="460" y2="60"/>
+    <line x1="392" y1="32" x2="400" y2="40"/>
+    <line x1="440" y1="80" x2="448" y2="88"/>
+    <line x1="448" y1="32" x2="440" y2="40"/>
+    <line x1="400" y1="80" x2="392" y2="88"/>
+  </g>
+  
+  <!-- Облака -->
+  <g fill="white" opacity="0.9">
+    <ellipse cx="100" cy="50" rx="20" ry="12"/>
+    <ellipse cx="115" cy="45" rx="15" ry="8"/>
+    <ellipse cx="85" cy="45" rx="12" ry="6"/>
+    
+    <ellipse cx="300" cy="80" rx="25" ry="15"/>
+    <ellipse cx="320" cy="75" rx="18" ry="10"/>
+    <ellipse cx="280" cy="75" rx="15" ry="8"/>
+  </g>
+  
+  <!-- Семья на газоне -->
+  
+  <!-- Папа -->
+  <g>
+    <!-- Тело -->
+    <ellipse cx="180" cy="240" rx="15" ry="25" fill="#2196F3"/>
+    <!-- Голова -->
+    <circle cx="180" cy="210" r="12" fill="#FFDBCB"/>
+    <!-- Волосы -->
+    <path d="M168 205 Q180 195 192 205 Q185 200 180 200 Q175 200 168 205" fill="#8D6E63"/>
+    <!-- Глаза -->
+    <circle cx="176" cy="208" r="1.5" fill="#333"/>
+    <circle cx="184" cy="208" r="1.5" fill="#333"/>
+    <!-- Улыбка -->
+    <path d="M175 213 Q180 216 185 213" stroke="#333" stroke-width="1" fill="none"/>
+    <!-- Руки -->
+    <ellipse cx="165" cy="230" rx="8" ry="3" fill="#FFDBCB" transform="rotate(-20 165 230)"/>
+    <ellipse cx="195" cy="230" rx="8" ry="3" fill="#FFDBCB" transform="rotate(20 195 230)"/>
+    <!-- Ноги -->
+    <ellipse cx="175" cy="270" rx="4" ry="15" fill="#424242"/>
+    <ellipse cx="185" cy="270" rx="4" ry="15" fill="#424242"/>
+  </g>
+  
+  <!-- Мама -->
+  <g>
+    <!-- Тело -->
+    <ellipse cx="220" cy="245" rx="12" ry="20" fill="#E91E63"/>
+    <!-- Голова -->
+    <circle cx="220" cy="220" r="10" fill="#FFDBCB"/>
+    <!-- Волосы -->
+    <path d="M210 215 Q220 205 230 215 Q225 210 220 210 Q215 210 210 215" fill="#D84315"/>
+    <!-- Глаза -->
+    <circle cx="217" cy="218" r="1.5" fill="#333"/>
+    <circle cx="223" cy="218" r="1.5" fill="#333"/>
+    <!-- Улыбка -->
+    <path d="M216 223 Q220 226 224 223" stroke="#333" stroke-width="1" fill="none"/>
+    <!-- Руки -->
+    <ellipse cx="208" cy="235" rx="7" ry="3" fill="#FFDBCB" transform="rotate(-15 208 235)"/>
+    <ellipse cx="232" cy="235" rx="7" ry="3" fill="#FFDBCB" transform="rotate(15 232 235)"/>
+    <!-- Ноги -->
+    <ellipse cx="216" cy="270" rx="3" ry="12" fill="#424242"/>
+    <ellipse cx="224" cy="270" rx="3" ry="12" fill="#424242"/>
+  </g>
+  
+  <!-- Ребенок -->
+  <g>
+    <!-- Тело -->
+    <ellipse cx="260" cy="255" rx="10" ry="15" fill="#4CAF50"/>
+    <!-- Голова -->
+    <circle cx="260" cy="235" r="8" fill="#FFDBCB"/>
+    <!-- Волосы -->
+    <path d="M252 230 Q260 225 268 230 Q264 228 260 228 Q256 228 252 230" fill="#FFC107"/>
+    <!-- Глаза -->
+    <circle cx="257" cy="233" r="1" fill="#333"/>
+    <circle cx="263" cy="233" r="1" fill="#333"/>
+    <!-- Улыбка -->
+    <path d="M256 237 Q260 240 264 237" stroke="#333" stroke-width="1" fill="none"/>
+    <!-- Руки подняты вверх от радости -->
+    <ellipse cx="248" cy="245" rx="6" ry="2" fill="#FFDBCB" transform="rotate(-45 248 245)"/>
+    <ellipse cx="272" cy="245" rx="6" ry="2" fill="#FFDBCB" transform="rotate(45 272 245)"/>
+    <!-- Ноги -->
+    <ellipse cx="256" cy="275" rx="3" ry="10" fill="#424242"/>
+    <ellipse cx="264" cy="275" rx="3" ry="10" fill="#424242"/>
+  </g>
+  
+  <!-- Собака -->
+  <g>
+    <!-- Тело -->
+    <ellipse cx="300" cy="270" rx="12" ry="8" fill="#8D6E63"/>
+    <!-- Голова -->
+    <ellipse cx="285" cy="265" rx="8" ry="6" fill="#8D6E63"/>
+    <!-- Уши -->
+    <ellipse cx="280" cy="260" rx="3" ry="5" fill="#6D4C41"/>
+    <ellipse cx="290" cy="260" rx="3" ry="5" fill="#6D4C41"/>
+    <!-- Глаза -->
+    <circle cx="282" cy="263" r="1" fill="#333"/>
+    <circle cx="288" cy="263" r="1" fill="#333"/>
+    <!-- Нос -->
+    <circle cx="285" cy="267" r="1" fill="#333"/>
+    <!-- Хвост (виляет от радости) -->
+    <path d="M312 268 Q318 260 315 275" stroke="#8D6E63" stroke-width="3" fill="none"/>
+    <!-- Лапы -->
+    <ellipse cx="295" cy="278" rx="2" ry="4" fill="#6D4C41"/>
+    <ellipse cx="305" cy="278" rx="2" ry="4" fill="#6D4C41"/>
+  </g>
+  
+  <!-- Спринклеры в действии (на заднем плане) -->
+  <g opacity="0.7">
+    <circle cx="120" cy="290" r="3" fill="#616161"/>
+    <circle cx="380" cy="285" r="3" fill="#616161"/>
+    
+    <!-- Струи воды -->
+    <path d="M120 290 Q110 280 105 270" stroke="#42A5F5" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M120 290 Q130 280 135 270" stroke="#42A5F5" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M380 285 Q370 275 365 265" stroke="#42A5F5" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M380 285 Q390 275 395 265" stroke="#42A5F5" stroke-width="2" fill="none" opacity="0.6"/>
+  </g>
+  
+  <!-- Цветы на газоне -->
+  <g>
+    <circle cx="150" cy="295" r="3" fill="#E91E63"/>
+    <circle cx="155" cy="292" r="2" fill="#FFEB3B"/>
+    <circle cx="145" cy="292" r="2" fill="#FFEB3B"/>
+    
+    <circle cx="350" cy="300" r="3" fill="#9C27B0"/>
+    <circle cx="355" cy="297" r="2" fill="#FFEB3B"/>
+    <circle cx="345" cy="297" r="2" fill="#FFEB3B"/>
+    
+    <circle cx="400" cy="295" r="3" fill="#FF5722"/>
+    <circle cx="405" cy="292" r="2" fill="#FFEB3B"/>
+    <circle cx="395" cy="292" r="2" fill="#FFEB3B"/>
+  </g>
+  
+  <!-- Эмоции радости (сердечки и звездочки) -->
+  <g fill="#E91E63" opacity="0.8">
+    <path d="M200 190 Q205 185 210 190 Q210 195 200 200 Q190 195 190 190 Q195 185 200 190" />
+    <path d="M240 180 Q245 175 250 180 Q250 185 240 190 Q230 185 230 180 Q235 175 240 180" />
+  </g>
+  
+  <g fill="#FFD54F" opacity="0.8">
+    <path d="M280 170 L285 180 L295 180 L287 187 L290 197 L280 192 L270 197 L273 187 L265 180 L275 180 Z"/>
+    <path d="M160 175 L163 182 L170 182 L165 187 L167 194 L160 191 L153 194 L155 187 L150 182 L157 182 Z"/>
+  </g>
+</svg>

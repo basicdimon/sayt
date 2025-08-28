@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="grassGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#66BB6A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BBDEFB;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#42A5F5;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1E88E5;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="sprinklerGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#757575;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#424242;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Фон неба -->
+  <rect x="0" y="0" width="400" height="200" fill="url(#skyGradient)"/>
+  
+  <!-- Газон -->
+  <rect x="0" y="200" width="400" height="100" fill="url(#grassGradient)"/>
+  
+  <!-- Трава (детали) -->
+  <g opacity="0.7">
+    <path d="M20 280 Q25 270 30 280" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M50 285 Q55 275 60 285" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M80 282 Q85 272 90 282" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M120 284 Q125 274 130 284" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M160 281 Q165 271 170 281" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M200 283 Q205 273 210 283" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M240 280 Q245 270 250 280" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M280 285 Q285 275 290 285" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M320 282 Q325 272 330 282" stroke="#2E7D32" stroke-width="2" fill="none"/>
+    <path d="M360 284 Q365 274 370 284" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Спринклеры -->
+  <g>
+    <!-- Спринклер 1 -->
+    <circle cx="100" cy="240" r="8" fill="url(#sprinklerGradient)"/>
+    <circle cx="100" cy="240" r="4" fill="#616161"/>
+    
+    <!-- Спринклер 2 -->
+    <circle cx="200" cy="240" r="8" fill="url(#sprinklerGradient)"/>
+    <circle cx="200" cy="240" r="4" fill="#616161"/>
+    
+    <!-- Спринклер 3 -->
+    <circle cx="300" cy="240" r="8" fill="url(#sprinklerGradient)"/>
+    <circle cx="300" cy="240" r="4" fill="#616161"/>
+  </g>
+  
+  <!-- Струи воды -->
+  <g>
+    <!-- Струи от спринклера 1 -->
+    <path d="M100 240 Q80 220 70 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+    <path d="M100 240 Q90 215 85 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M100 240 Q110 215 115 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M100 240 Q120 220 130 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+    
+    <!-- Струи от спринклера 2 -->
+    <path d="M200 240 Q180 220 170 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+    <path d="M200 240 Q190 215 185 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M200 240 Q210 215 215 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M200 240 Q220 220 230 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+    
+    <!-- Струи от спринклера 3 -->
+    <path d="M300 240 Q280 220 270 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+    <path d="M300 240 Q290 215 285 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M300 240 Q310 215 315 195" stroke="url(#waterGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M300 240 Q320 220 330 200" stroke="url(#waterGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+  </g>
+  
+  <!-- Капли воды -->
+  <g>
+    <circle cx="75" cy="210" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="95" cy="205" r="1.5" fill="#1976D2" opacity="0.7"/>
+    <circle cx="110" cy="208" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="125" cy="212" r="1.5" fill="#1976D2" opacity="0.7"/>
+    
+    <circle cx="175" cy="210" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="195" cy="205" r="1.5" fill="#1976D2" opacity="0.7"/>
+    <circle cx="210" cy="208" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="225" cy="212" r="1.5" fill="#1976D2" opacity="0.7"/>
+    
+    <circle cx="275" cy="210" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="295" cy="205" r="1.5" fill="#1976D2" opacity="0.7"/>
+    <circle cx="310" cy="208" r="2" fill="#1976D2" opacity="0.8"/>
+    <circle cx="325" cy="212" r="1.5" fill="#1976D2" opacity="0.7"/>
+  </g>
+  
+  <!-- Подземные трубы (видимые части) -->
+  <g opacity="0.6">
+    <line x1="50" y1="250" x2="350" y2="250" stroke="#795548" stroke-width="4"/>
+    <line x1="100" y1="240" x2="100" y2="250" stroke="#795548" stroke-width="3"/>
+    <line x1="200" y1="240" x2="200" y2="250" stroke="#795548" stroke-width="3"/>
+    <line x1="300" y1="240" x2="300" y2="250" stroke="#795548" stroke-width="3"/>
+  </g>
+  
+  <!-- Солнце -->
+  <circle cx="350" cy="50" r="25" fill="#FFD54F" opacity="0.9"/>
+  <g stroke="#FFD54F" stroke-width="2" opacity="0.7">
+    <line x1="350" y1="15" x2="350" y2="25"/>
+    <line x1="350" y1="75" x2="350" y2="85"/>
+    <line x1="315" y1="50" x2="325" y2="50"/>
+    <line x1="375" y1="50" x2="385" y2="50"/>
+    <line x1="328" y1="28" x2="335" y2="35"/>
+    <line x1="365" y1="65" x2="372" y2="72"/>
+    <line x1="372" y1="28" x2="365" y2="35"/>
+    <line x1="335" y1="65" x2="328" y2="72"/>
+  </g>
+  
+  <!-- Облака -->
+  <g fill="white" opacity="0.8">
+    <ellipse cx="80" cy="60" rx="15" ry="8"/>
+    <ellipse cx="90" cy="55" rx="12" ry="6"/>
+    <ellipse cx="70" cy="55" rx="10" ry="5"/>
+    
+    <ellipse cx="250" cy="80" rx="18" ry="10"/>
+    <ellipse cx="265" cy="75" rx="15" ry="8"/>
+    <ellipse cx="235" cy="75" rx="12" ry="6"/>
+  </g>
+</svg>

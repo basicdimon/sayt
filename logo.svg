@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150">
+  <defs>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4682B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E90FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9ACD32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7CB342;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#689F38;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Фон -->
+  <rect x="0" y="0" width="400" height="150" fill="none"/>
+  
+  <!-- Капля воды -->
+  <path d="M60 100 Q40 80 40 60 Q40 35 60 20 Q80 35 80 60 Q80 80 60 100 Z" 
+        fill="url(#waterGradient)" stroke="#1565C0" stroke-width="2"/>
+  
+  <!-- Блик на капле -->
+  <ellipse cx="55" cy="45" rx="6" ry="12" fill="#E6F3FF" opacity="0.8"/>
+  
+  <!-- Зеленый лист -->
+  <path d="M85 60 Q100 40 120 45 Q140 50 135 70 Q130 90 110 95 Q90 90 80 70 Q82 65 85 60 Z" 
+        fill="url(#leafGradient)" stroke="#558B2F" stroke-width="2"/>
+  
+  <!-- Центральная прожилка листа -->
+  <path d="M88 65 Q105 60 125 75" stroke="#4A7C59" stroke-width="1.5" fill="none" opacity="0.8"/>
+  
+  <!-- Боковые прожилки -->
+  <path d="M95 70 Q105 68 115 75" stroke="#4A7C59" stroke-width="1" fill="none" opacity="0.7"/>
+  <path d="M98 80 Q108 78 118 85" stroke="#4A7C59" stroke-width="1" fill="none" opacity="0.7"/>
+  
+  <!-- Текст логотипа -->
+  <text x="160" y="70" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2C3E50">CrimeaPoliv</text>
+  <text x="160" y="95" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#7F8C8D">Сделай свой участок красивым</text>
+</svg>
